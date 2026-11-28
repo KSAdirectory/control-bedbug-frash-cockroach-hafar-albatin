@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/control-bedbug-frash-cockroach-hafar-albatin/sitemap.xml
